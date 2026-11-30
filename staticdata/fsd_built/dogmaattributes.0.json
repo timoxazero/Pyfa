@@ -35099,7 +35099,7 @@
       "ja": "支援戦闘機部隊の制限", 
       "ko": "서포트 파이터 편대 한계", 
       "ru": "Ограничение по отрядам истребителей поддержки", 
-      "zh": "后勤铁骑舰载机中队限制"
+      "zh": "支援铁骑舰载机中队限制"
     }, 
     "displayNameID": 311176, 
     "displayWhenZero": 0, 
@@ -43505,7 +43505,7 @@
       "ja": "スタンドアップサポート戦闘機分隊制限", 
       "ko": "스탠드업 서포트 파이터 편대 제한", 
       "ru": "Ограничение по отрядам истребителей поддержки", 
-      "zh": "屹立后勤铁骑舰载机中队限制"
+      "zh": "屹立支援铁骑舰载机中队限制"
     }, 
     "displayNameID": 317098, 
     "displayWhenZero": 0, 
@@ -48681,14 +48681,14 @@
     "defaultValue": 0.0, 
     "description": "If set on a charge or module type, will prevent it from being activated in hazard system", 
     "displayName": {
-      "de": "Kann nicht in Zarzakh verwendet werden ", 
-      "en-us": "Unusable in Zarzakh ", 
-      "es": "Inutilizable en Zarzakh ", 
-      "fr": "Inutilisable à Zarzakh ", 
-      "ja": "ザルザクでは使用不可 ", 
-      "ko": "자르자크에서 사용 불가 ", 
-      "ru": "Нельзя использовать в Zarzakh ", 
-      "zh": "无法在扎尔扎克使用 "
+      "de": "Kann nicht in Zarzakh verwendet werden", 
+      "en-us": "Unusable in Zarzakh", 
+      "es": "Inutilizable en Zarzakh", 
+      "fr": "Inutilisable à Zarzakh", 
+      "ja": "ザルザクでは使用不可", 
+      "ko": "자르자크에서 사용 불가", 
+      "ru": "Нельзя использовать в Zarzakh", 
+      "zh": "无法在扎尔扎克使用"
     }, 
     "displayNameID": 669819, 
     "displayWhenZero": 0, 
@@ -51189,7 +51189,7 @@
       "ja": "ブリーチャーポッドダメージレジスタンス", 
       "ko": "침투 포드 피해 저항력", 
       "ru": "Сопротивляемость урону внедряющейся капсулы", 
-      "zh": "分裂者级太空舱伤害抗性"
+      "zh": "突破者座舱伤害抗性"
     }, 
     "displayNameID": 1047242, 
     "displayWhenZero": 0, 
@@ -51213,7 +51213,7 @@
       "ja": "起動中ブリーチャーポッド被ダメージ量", 
       "ko": "받은 활성화 침투 포드 피해", 
       "ru": "Активный урон от внедряющейся капсулы", 
-      "zh": "已激活的分裂者级太空舱伤害承受量"
+      "zh": "已激活的突破者座舱伤害承受量"
     }, 
     "displayNameID": 1047243, 
     "displayWhenZero": 0, 
@@ -51480,6 +51480,7 @@
       "de": "AIR-Akademie-Gegenstand", 
       "en-us": "AIR Academy Item", 
       "es": "Objeto de la Academia AIR", 
+      "fr": "Objet de l'AIR Academy", 
       "ja": "AIRアカデミーアイテム", 
       "ko": "AIR 아카데미 아이템", 
       "ru": "Предмет Академии АМИ", 
@@ -51495,6 +51496,7 @@
       "de": "Diese Schiffe, Module und Munition sind einzigartig für das AIR-Akademie-Schiffe-Programm. Akademie-Module sind nur mit Akademie-Schiffen kompatibel und Akademie-Munition kann nur in Akademie-Module geladen werden.", 
       "en-us": "These ships, modules, and charges are unique to the AIR Academy Ships program. Academy modules can only be fit onto Academy ships, and Academy charges can only be loaded into Academy modules.", 
       "es": "Estas naves, módulos y cargas son exclusivos del programa de naves de la Academia AIR. Los módulos de la Academia solo pueden equiparse en naves de la Academia, y las cargas de la Academia solo pueden cargarse en módulos de la Academia.", 
+      "fr": "Ces vaisseaux, modules et charges sont propres au programme de vaisseaux de l'AIR Academy. Les modules Academy ne peuvent être installés que sur des vaisseaux Academy, et les charges Academy ne peuvent être utilisées que dans des modules Academy.", 
       "ja": "これらの艦船、モジュール、弾薬はAIRアカデミー艦船プログラム専用である。アカデミーモジュールはアカデミー艦船にのみ装備でき、アカデミー弾薬はアカデミーモジュールにのみ装填できる。", 
       "ko": "AIR 아카데미 함선 프로그램으로 사용할 수 있는 함선, 모듈, 탄약입니다. 아카데미 모듈과 탄약은 아카데미 함선에 피팅하거나 탑재할 수 있습니다.", 
       "ru": "Корабли, модули и боеприпасы от Академии АМИ. Модули Академии можно устанавливать только на корабли Академии, а боеприпасы Академии можно загружать только в модули Академии.", 
@@ -51514,6 +51516,7 @@
       "de": "Gleichwertiger Standardgegenstand", 
       "en-us": "Equivalent Standard Item", 
       "es": "Objeto estándar equivalente", 
+      "fr": "Objet standard équivalent", 
       "ja": "対応する通常アイテム", 
       "ko": "같은 종류의 동급 아이템", 
       "ru": "Эквивалентный обычный предмет", 
@@ -51529,6 +51532,7 @@
       "de": "Der Standard-Tech 1-Gegenstand, der diesem AIR-Akademie-Gegenstand am ähnlichsten ist", 
       "en-us": "The standard tech 1 item that most closely matches this AIR Academy item", 
       "es": "El objeto estándar T1 más parecido a este objeto de la Academia AIR.", 
+      "fr": "L'objet standard Tech I correspondant le mieux à cet objet AIR Academy", 
       "ja": "このAIRアカデミーアイテムに最も近い、標準のT1アイテム。", 
       "ko": "해당 AIR 아카데미 아이템과 가장 비슷한 일반 테크 I 아이템입니다.", 
       "ru": "Обычный предмет 1-го техноуровня, наиболее близкий к этому предмету Академии АМИ", 
@@ -52181,7 +52185,7 @@
       "de": "Netz-Resistenzbonus", 
       "en-us": "Web Resistance Bonus", 
       "es": "Bonificación de resistencia a redes ralentizadoras", 
-      "fr": "de bonus à la résistance aux stases", 
+      "fr": "Bonus de résistance aux stases", 
       "ja": "ウェビファイヤーボーナス", 
       "ko": "스테이시스 웹 저항력 보너스", 
       "ru": "Усиление сопротивляемости стазис-индукции", 
@@ -52253,7 +52257,7 @@
       "de": "Reduktion des Signaturradius des Schiffs", 
       "en-us": "Ship Signature Radius Reduction", 
       "es": "Reducción de radio de la señal de la nave", 
-      "fr": "de réduction au rayon de signature du vaisseau", 
+      "fr": "Réduction du rayon de signature du vaisseau", 
       "ja": "艦船のシグネチャ半径縮小", 
       "ko": "함선 시그니처 반경 감소", 
       "ru": "Уменьшение радиуса сигнатуры", 
@@ -52277,7 +52281,7 @@
       "de": "Abzug auf Schild-, Panzerungs- und Struktur-HP", 
       "en-us": "Shield Armor And Structure Hitpoint Penalty", 
       "es": "Penalización de puntos de vida de la estructura y blindaje del escudo", 
-      "fr": "de pénalité de points de vie du bouclier, du blindage et de la structure", 
+      "fr": "De pénalité de points de vie du bouclier, du blindage et de la structure", 
       "ja": "シールドアーマーおよびストラクチャHPのペナルティ", 
       "ko": "실드, 장갑, 구조물 내구도 감소", 
       "ru": "Штраф к прочности щитов, брони и корпуса", 
@@ -52301,7 +52305,7 @@
       "de": "Bonus auf Schaden von Hybridgeschütztürmen", 
       "en-us": "Hybrid Turret Damage Bonus", 
       "es": "Bonificación de daño de la torreta híbrida", 
-      "fr": "bonus aux dégâts des tourelles hybrides", 
+      "fr": "Bonus aux dégâts des tourelles hybrides", 
       "ja": "ハイブリッドタレットダメージボーナス", 
       "ko": "하이브리드 터렛 피해량 증가", 
       "ru": "Бонус к урону гибридных орудий", 
@@ -52325,7 +52329,7 @@
       "de": "Bonus auf Schaden von Energiegeschütztürmen", 
       "en-us": "Energy Turret Damage Bonus", 
       "es": "Bonificación de daño de la torreta de energía", 
-      "fr": "bonus aux dégâts des tourelles à énergie", 
+      "fr": "Bonus aux dégâts des tourelles à énergie", 
       "ja": "エネルギータレットダメージボーナス", 
       "ko": "에너지 터렛 피해량 증가", 
       "ru": "Бонус к урону лазерных орудий", 
@@ -52349,7 +52353,7 @@
       "de": "Bonus auf Schaden von Projektilwaffentürmen", 
       "en-us": "Projectile Turret Damage Bonus", 
       "es": "Bonificación de daño de la torreta de proyectiles", 
-      "fr": "bonus aux dégâts des tourelles à projectiles", 
+      "fr": "Bonus aux dégâts des tourelles à projectiles", 
       "ja": "プロジェクタイルタレットダメージボーナス", 
       "ko": "발사체 터렛 피해량 증가", 
       "ru": "Бонус к урону баллистических орудий", 
@@ -52373,7 +52377,7 @@
       "de": "Lenkwaffenschaden-Bonus", 
       "en-us": "Missile Damage Bonus", 
       "es": "Bonificación de daño de misiles", 
-      "fr": "bonus aux dégâts des missiles", 
+      "fr": "Bonus aux dégâts des missiles", 
       "ja": "ミサイルダメージボーナス", 
       "ko": "미사일 피해 보너스", 
       "ru": "Коэффициент урона ракет", 
@@ -52412,7 +52416,8 @@
     "dataType": 5, 
     "defaultValue": 0.0, 
     "displayName": {
-      "en-us": "Remote Capacitor Transmitter Impedance Bonus"
+      "en-us": "Remote Capacitor Transmitter Impedance Bonus", 
+      "zh": "远程电容传输阻扰加成"
     }, 
     "displayNameID": 1055367, 
     "displayWhenZero": 0, 
@@ -52501,7 +52506,7 @@
     "defaultValue": 0.0, 
     "displayName": {
       "de": "Aktiver Geschwindigkeitsbonus", 
-      "en-us": "Active Speed Boost Amount", 
+      "en-us": "Active Speed Boost Multiplier", 
       "es": "Cantidad de potenciador de velocidad activa", 
       "fr": "Quantité de bonus de vitesse actif", 
       "ja": "アクティブ時の速度ブースト総量", 
@@ -52515,8 +52520,13 @@
     "iconID": 98, 
     "name": "moduleAberrantOverdriveActiveSpeedBoostAmount", 
     "published": 1, 
-    "stackable": 0, 
-    "unitID": 105
+    "stackable": 1, 
+    "tooltipDescription": {
+      "en-us": "While this module is active its passive effect is vastly increased in effectiveness"
+    }, 
+    "tooltipDescriptionID": 1063013, 
+    "tooltipTitleID": 1063012, 
+    "unitID": 104
   }, 
   "6482": {
     "attributeID": 6482, 
@@ -52525,7 +52535,7 @@
     "defaultValue": 0.0, 
     "displayName": {
       "de": "Aktive Schildbooster-Leistung", 
-      "en-us": "Active Shield Booster Amount", 
+      "en-us": "Active Shield Boost Bonus Multiplier", 
       "es": "Cantidad de potenciadores de escudo activos", 
       "fr": "Quantité active du booster de bouclier", 
       "ja": "アクティブ時のシールドブースター回復量", 
@@ -52539,8 +52549,13 @@
     "iconID": 2104, 
     "name": "moduleAberrantShieldBoostAmplifierShieldBoosterBonusEffect", 
     "published": 1, 
-    "stackable": 0, 
-    "unitID": 105
+    "stackable": 1, 
+    "tooltipDescription": {
+      "en-us": "While this module is active its passive effect is vastly increased in effectiveness"
+    }, 
+    "tooltipDescriptionID": 1063009, 
+    "tooltipTitleID": 1063008, 
+    "unitID": 104
   }, 
   "6483": {
     "attributeID": 6483, 
@@ -52549,7 +52564,7 @@
     "defaultValue": 0.0, 
     "displayName": {
       "de": "Aktiver Bonus auf die maximale Geschwindigkeit von Drohnen und Jägern", 
-      "en-us": "Active Drone and Fighter Maximum Velocity Bonus", 
+      "en-us": "Drone and Fighter Maximum Velocity Bonus Multiplier", 
       "es": "Bonificación de velocidad máx. de drones y cazas activos", 
       "fr": "Bonus actif de vitesse maximale des drones et chasseurs", 
       "ja": "アクティブ時のドローンおよび戦闘機の最高速度ボーナス", 
@@ -52563,8 +52578,13 @@
     "iconID": 2988, 
     "name": "moduleAberrantDroneNavigationComputerBonusEffect", 
     "published": 1, 
-    "stackable": 0, 
-    "unitID": 105
+    "stackable": 1, 
+    "tooltipDescription": {
+      "en-us": "While this module is active its passive effect is vastly increased in effectiveness"
+    }, 
+    "tooltipDescriptionID": 1063011, 
+    "tooltipTitleID": 1063010, 
+    "unitID": 104
   }, 
   "6484": {
     "attributeID": 6484, 
@@ -52573,7 +52593,7 @@
     "defaultValue": 1.0, 
     "displayName": {
       "de": "Aktiver Bonus auf Energiespeicher-Wiederaufladerate", 
-      "en-us": "Active Capacitor recharge rate bonus", 
+      "en-us": "Active Recharge Rate Multiplier", 
       "es": "Bonificación de ritmo de carga del condensador activo", 
       "fr": "Bonus actif de vitesse de recharge du capaciteur", 
       "ja": "アクティブ時のキャパシタ充電速度ボーナス", 
@@ -52583,12 +52603,17 @@
     }, 
     "displayNameID": 1057166, 
     "displayWhenZero": 0, 
-    "highIsGood": 0, 
+    "highIsGood": 1, 
     "iconID": 1400, 
-    "name": "moduleAberrantCapRechargerBonusEffect", 
+    "name": "moduleAberrantCapRechargerBonusEffectFAKE", 
     "published": 1, 
     "stackable": 1, 
-    "unitID": 111
+    "tooltipDescription": {
+      "en-us": "While this module is active its passive effect is vastly increased in effectiveness"
+    }, 
+    "tooltipDescriptionID": 1063007, 
+    "tooltipTitleID": 1063006, 
+    "unitID": 104
   }, 
   "6497": {
     "attributeID": 6497, 
@@ -52671,5 +52696,23 @@
     "name": "roleMaxActiveDronesAssign", 
     "published": 0, 
     "stackable": 0
+  }, 
+  "6557": {
+    "attributeID": 6557, 
+    "categoryID": 5, 
+    "dataType": 5, 
+    "defaultValue": 1.0, 
+    "description": "Amount of time taken to fully recharge the capacitor.\r\nThis is a HIDDEN postAssignment Attribute - We need to do some bad things to get a 0.88x multiplier to be a 0.64x multiplier. This seemed to be the cleanest way without dividing the number by 1.375 or making a new dogma attribute with postPercentage that wouldn't be as strong. This is probably the easiest way to not confuse future game designers and balancers", 
+    "displayName": {
+      "en-us": "Capacitor recharge rate bonus"
+    }, 
+    "displayNameID": 1063051, 
+    "displayWhenZero": 0, 
+    "highIsGood": 0, 
+    "iconID": 1400, 
+    "name": "ModuleAberrantCapacitorRechargeRatePostAssignmentHidden", 
+    "published": 0, 
+    "stackable": 1, 
+    "unitID": 105
   }
 }

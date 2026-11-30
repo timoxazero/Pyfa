@@ -9670,7 +9670,7 @@ class Effect3174(BaseEffect):
 
     Used by:
     Modules from group: Stasis Grappler (8 of 8)
-    Modules from group: Stasis Web (20 of 20)
+    Modules from group: Stasis Web (21 of 21)
     Modules from group: Warp Scrambler (58 of 59)
     """
 
@@ -26845,7 +26845,7 @@ class Effect6426(BaseEffect):
 
     Used by:
     Modules from group: Stasis Grappler (8 of 8)
-    Modules from group: Stasis Web (20 of 20)
+    Modules from group: Stasis Web (21 of 21)
     Starbases from group: Stasis Webification Battery (3 of 3)
     """
 
@@ -44002,10 +44002,10 @@ class Effect12963(BaseEffect):
     rigSetAmarrNavyBonusModAddSetRigGroup
 
     Used by:
-    Modules named like: Imperial Navy (66 of 69)
+    Modules named like: Imperial Navy (67 of 70)
     """
 
-    runTime = 'early'
+    runTime = 'earliest'
     type = 'offline'
 
     @staticmethod
@@ -44023,7 +44023,7 @@ class Effect12964(BaseEffect):
     Modules named like: Caldari Navy (51 of 54)
     """
 
-    runTime = 'early'
+    runTime = 'earliest'
     type = 'offline'
 
     @staticmethod
@@ -44041,7 +44041,7 @@ class Effect12965(BaseEffect):
     Modules named like: Federation Navy (65 of 68)
     """
 
-    runTime = 'early'
+    runTime = 'earliest'
     type = 'offline'
 
     @staticmethod
@@ -44059,7 +44059,7 @@ class Effect12966(BaseEffect):
     Modules named like: Republic Fleet (75 of 78)
     """
 
-    runTime = 'early'
+    runTime = 'earliest'
     type = 'offline'
 
     @staticmethod
@@ -44100,8 +44100,7 @@ class Effect12969(BaseEffect):
 
     @staticmethod
     def handler(fit, module, context, projectionRange, **kwargs):
-        count = sum(mod.getModifiedItemAttr('rigSetGallenteNavyModule', 0) for mod in fit.modules
-                    if not mod.isEmpty)
+        count = module.getModifiedItemAttr('rigSetGallenteNavyBonus', 0)
         for attr in ('rigHybridTurretDamageBonus', 'hullHpBonus', 'repairBonus', 'trackingSpeedBonus'):
             module.increaseItemAttr(attr, count, **kwargs)
 
@@ -44189,8 +44188,7 @@ class Effect12982(BaseEffect):
 
     @staticmethod
     def handler(fit, module, context, projectionRange, **kwargs):
-        count = sum(mod.getModifiedItemAttr('rigSetAmarrNavyModule', 0) for mod in fit.modules
-                    if not mod.isEmpty)
+        count = module.getModifiedItemAttr('rigSetAmarrNavyBonus', 0)
         for attr in ('rigEnergyTurretDamageBonus', 'capacitorCapacityBonus', 'armorHpBonus'):
             module.increaseItemAttr(attr, count, **kwargs)
         for attr in ('capNeedBonus',):
@@ -44210,8 +44208,7 @@ class Effect12984(BaseEffect):
 
     @staticmethod
     def handler(fit, module, context, projectionRange, **kwargs):
-        count = sum(mod.getModifiedItemAttr('rigSetMinmatarFleetModule', 0) for mod in fit.modules
-                    if not mod.isEmpty)
+        count = module.getModifiedItemAttr('rigSetMinmatarFleetBonus', 0)
         for attr in ('rigProjectileTurretDamageBonus', 'velocityBonus', 'trackingSpeedBonus'):
             module.increaseItemAttr(attr, count, **kwargs)
         for attr in ('durationSkillBonus',):
@@ -44231,8 +44228,7 @@ class Effect12985(BaseEffect):
 
     @staticmethod
     def handler(fit, module, context, projectionRange, **kwargs):
-        count = sum(mod.getModifiedItemAttr('rigSetCaldariNavyModule', 0) for mod in fit.modules
-                    if not mod.isEmpty)
+        count = module.getModifiedItemAttr('rigSetCaldariNavyBonus', 0)
         for attr in ('speedFactor', 'rigMissileLauncherDamageBonus', 'shieldCapacityBonus', 'maxTargetRangeBonus'):
             module.increaseItemAttr(attr, count, **kwargs)
 
@@ -44245,7 +44241,7 @@ class Effect12989(BaseEffect):
     Modules named like: Dark Blood (64 of 67)
     """
 
-    runTime = 'early'
+    runTime = 'earliest'
     type = 'offline'
 
     @staticmethod
@@ -44263,7 +44259,7 @@ class Effect12990(BaseEffect):
     Modules named like: True Sansha (74 of 77)
     """
 
-    runTime = 'early'
+    runTime = 'earliest'
     type = 'offline'
 
     @staticmethod
@@ -44281,7 +44277,7 @@ class Effect12991(BaseEffect):
     Modules named like: Dread Guristas (54 of 57)
     """
 
-    runTime = 'early'
+    runTime = 'earliest'
     type = 'offline'
 
     @staticmethod
@@ -44299,7 +44295,7 @@ class Effect12992(BaseEffect):
     Modules named like: Shadow Serpentis (71 of 74)
     """
 
-    runTime = 'early'
+    runTime = 'earliest'
     type = 'offline'
 
     @staticmethod
@@ -44317,7 +44313,7 @@ class Effect12993(BaseEffect):
     Modules named like: Domination (86 of 89)
     """
 
-    runTime = 'early'
+    runTime = 'earliest'
     type = 'offline'
 
     @staticmethod
@@ -44416,8 +44412,7 @@ class Effect13000(BaseEffect):
 
     @staticmethod
     def handler(fit, module, context, projectionRange, **kwargs):
-        count = sum(mod.getModifiedItemAttr('rigSetDarkBloodModule', 0) for mod in fit.modules
-                    if not mod.isEmpty)
+        count = module.getModifiedItemAttr('rigSetDarkBloodBonus', 0)
         for attr in (
                 'rigNosferatuNeutralizerDrainAmount', 'rigNosferatuNeutralizerDrainAmountOverheatingBonus',
                 'rigNosferatuNeutralizerOptimalRange', 'rigNosferatuNeutralizerFalloffRange',
@@ -44505,8 +44500,7 @@ class Effect13006(BaseEffect):
 
     @staticmethod
     def handler(fit, module, context, projectionRange, **kwargs):
-        count = sum(mod.getModifiedItemAttr('rigSetTrueSanshaModule', 0) for mod in fit.modules
-                    if not mod.isEmpty)
+        count = module.getModifiedItemAttr('rigSetTrueSanshaBonus', 0)
         for attr in (
                 'rigEnergyTurretDamageBonus', 'rigAfterburnerSpeedBonus', 'rigAfterburnerOverloadingBonus',
                 'trackingSpeedBonus'):
@@ -44542,8 +44536,7 @@ class Effect13008(BaseEffect):
 
     @staticmethod
     def handler(fit, module, context, projectionRange, **kwargs):
-        count = sum(mod.getModifiedItemAttr('rigSetShadowSerpentisModule', 0) for mod in fit.modules
-                    if not mod.isEmpty)
+        count = module.getModifiedItemAttr('rigSetShadowSerpentisBonus', 0)
         for attr in ('falloffBonus', 'rigHybridTurretDamageBonus', 'velocityBonus'):
             module.increaseItemAttr(attr, count, **kwargs)
         for attr in ('rigStasisWebResistance',):
@@ -44612,8 +44605,7 @@ class Effect13012(BaseEffect):
 
     @staticmethod
     def handler(fit, module, context, projectionRange, **kwargs):
-        count = sum(mod.getModifiedItemAttr('rigSetDreadGuristasModule', 0) for mod in fit.modules
-                    if not mod.isEmpty)
+        count = module.getModifiedItemAttr('rigSetDreadGuristasBonus', 0)
         for attr in ('droneDamageBonus', 'rangeSkillBonus', 'scanSkillEwStrengthBonus', 'hullHpBonus'):
             module.increaseItemAttr(attr, count, **kwargs)
         for attr in (
@@ -44651,8 +44643,7 @@ class Effect13016(BaseEffect):
 
     @staticmethod
     def handler(fit, module, context, projectionRange, **kwargs):
-        count = sum(mod.getModifiedItemAttr('rigSetDominationAngelModule', 0) for mod in fit.modules
-                    if not mod.isEmpty)
+        count = module.getModifiedItemAttr('rigSetDominationAngelBonus', 0)
         for attr in ('rigProjectileTurretDamageBonus', 'falloffBonus', 'WarpSBonus'):
             module.increaseItemAttr(attr, count, **kwargs)
         for attr in ('rigSignatureRadiusBonus',):
@@ -44804,13 +44795,14 @@ class Effect13048(BaseEffect):
     Module: 'Vigilant' Vital Overdrive Injector System
     """
 
+    runTime = 'early'
     type = 'active'
 
     @staticmethod
     def handler(fit, module, context, projectionRange, **kwargs):
-        fit.ship.boostItemAttr(
-            'maxVelocity', module.getModifiedItemAttr('moduleAberrantOverdriveActiveSpeedBoostAmount'),
-            stackingPenalties=True, **kwargs)
+        module.multiplyItemAttr(
+            'implantBonusVelocity', module.getModifiedItemAttr('moduleAberrantOverdriveActiveSpeedBoostAmount'),
+            **kwargs)
 
 
 class Effect13049(BaseEffect):
@@ -44821,15 +44813,14 @@ class Effect13049(BaseEffect):
     Module: 'Vigilant' Vital Shield Boost Amplifier
     """
 
+    runTime = 'early'
     type = 'active'
 
     @staticmethod
     def handler(fit, module, context, projectionRange, **kwargs):
-        bonus = module.getModifiedItemAttr('moduleAberrantShieldBoostAmplifierShieldBoosterBonusEffect')
-        fit.modules.filteredItemBoost(
-            lambda mod: (mod.item.requiresSkill('Shield Operation')
-                         or mod.item.requiresSkill('Capital Shield Operation')),
-            'shieldBonus', bonus, stackingPenalties=True, **kwargs)
+        module.multiplyItemAttr(
+            'shieldBoostMultiplier',
+            module.getModifiedItemAttr('moduleAberrantShieldBoostAmplifierShieldBoosterBonusEffect'), **kwargs)
 
 
 class Effect13050(BaseEffect):
@@ -44840,31 +44831,32 @@ class Effect13050(BaseEffect):
     Module: 'Vigilant' Vital Drone Navigation Computer
     """
 
+    runTime = 'early'
     type = 'active'
 
     @staticmethod
-    def handler(fit, src, context, projectionRange, **kwargs):
-        bonus = src.getModifiedItemAttr('moduleAberrantDroneNavigationComputerBonusEffect')
-        fit.fighters.filteredItemBoost(lambda mod: mod.item.requiresSkill('Fighters'), 'maxVelocity', bonus,
-                                       stackingPenalties=True, **kwargs)
-        fit.drones.filteredItemBoost(lambda mod: mod.item.requiresSkill('Drones'), 'maxVelocity', bonus,
-                                     stackingPenalties=True, **kwargs)
+    def handler(fit, module, context, projectionRange, **kwargs):
+        module.multiplyItemAttr(
+            'speedFactor', module.getModifiedItemAttr('moduleAberrantDroneNavigationComputerBonusEffect'),
+            stackingPenalties=True, **kwargs)
 
 
 class Effect13051(BaseEffect):
     """
-    moduleAberrantCapRechargerBonusEffectActivation
+    moduleAberrantCapRechargerBonusEffectActivationPostAssignment
 
     Used by:
     Module: 'Vigilant' Vital Cap Recharger
     """
 
+    runTime = 'early'
     type = 'active'
 
     @staticmethod
     def handler(fit, module, context, projectionRange, **kwargs):
-        fit.ship.multiplyItemAttr(
-            'rechargeRate', module.getModifiedItemAttr('moduleAberrantCapRechargerBonusEffect'), **kwargs)
+        module.forceItemAttr(
+            'capacitorRechargeRateMultiplier',
+            module.getModifiedItemAttr('ModuleAberrantCapacitorRechargeRatePostAssignmentHidden'), **kwargs)
 
 
 class Effect13053(BaseEffect):
